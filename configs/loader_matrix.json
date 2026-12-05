@@ -1,0 +1,5 @@
+{
+  "javaSupported": ["1.12.2", "1.16.5", "1.20.1", "1.21.1"],
+  "loaders": ["forge", "fabric"],
+  "requiresGeckoLib": true
+}
